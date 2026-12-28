@@ -27,9 +27,9 @@
 <br>
 
 ## 🚀 About Me
-- 🌱 Currently working on **Fullstack Development, DSA, Machine Learning** (and a bit of Agentic AI 🤖)  
-- 🤝 Open to collaborate on **impactful & fun projects** (Ready to intern!)  
-- 🎯 Goal for 2025: **Master AI-driven Fullstack**  
+- 🌱 Currently working on **Fullstack Development, DSA, AI** 
+- 🤝 Open to collaborate on **impactful & fun projects** (Ready to work!)  
+- 🎯 Goal for 2027: **Master AI-driven Fullstack**  
 
 ---
 
